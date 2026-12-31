@@ -3,6 +3,8 @@
 A read-only check of an AWS account for the security and cost mistakes that are easy to leave behind.
 Run it from a terminal, or let it email a report every Monday.
 
+Case study: https://louisl.dev/aws-sweep
+
 ## Checks
 
 | Severity | Check |
