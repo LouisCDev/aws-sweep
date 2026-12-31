@@ -1,0 +1,25 @@
+{
+  "name": "aws-sweep",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "bin": {
+    "aws-sweep": "src/cli.mjs"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test",
+    "sweep": "node src/cli.mjs"
+  },
+  "dependencies": {
+    "@aws-sdk/client-cloudwatch-logs": "^3.1200.0",
+    "@aws-sdk/client-ec2": "^3.1200.0",
+    "@aws-sdk/client-iam": "^3.1200.0",
+    "@aws-sdk/client-s3": "^3.1200.0",
+    "@aws-sdk/client-s3-control": "^3.1200.0",
+    "@aws-sdk/client-sns": "^3.1200.0",
+    "@aws-sdk/client-sts": "^3.1200.0"
+  }
+}

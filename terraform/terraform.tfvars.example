@@ -1,0 +1,2 @@
+report_topic_name = "your-sns-topic"
+deploy_subject    = "repo:OWNER/aws-sweep:ref:refs/heads/main"
