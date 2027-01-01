@@ -5,6 +5,10 @@ Run it from a terminal, or let it email a report every Monday.
 
 Case study: https://louisl.dev/aws-sweep
 
+## Architecture
+
+![aws-sweep architecture on AWS](docs/architecture.png)
+
 ## Checks
 
 | Severity | Check |
