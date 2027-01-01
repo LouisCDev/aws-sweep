@@ -30,7 +30,7 @@ npm ci
 node src/cli.mjs us-east-1 us-east-2
 ```
 
-It exits with code 2 when there is a high severity finding, so it can gate a pipeline.
+It exits with code 2 when there is a high severity finding and 3 when part of the scan could not run, so it can gate a pipeline.
 
 Example output (made-up account):
 
